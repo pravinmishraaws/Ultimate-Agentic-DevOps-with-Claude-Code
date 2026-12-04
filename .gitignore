@@ -1,0 +1,19 @@
+# Terraform: provider binaries, state, and local variable files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Keep terraform/.terraform.lock.hcl tracked (do not ignore it).
+
+# Claude Code local settings (may hold AWS config) and deploy log
+.claude/settings.local.json
+.claude/deploy.log
