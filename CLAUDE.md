@@ -30,7 +30,7 @@ Static HTML/CSS portfolio website deployed to AWS using S3 + CloudFront, provisi
 ## MCP Servers (`.mcp.json`)
 
 Two MCP servers are configured for Claude Code:
-- **aws** (`awslabs.aws-api-mcp-server`) — Direct AWS API access for querying and managing resources
+- **aws** (AWS MCP Server, through `mcp-proxy-for-aws`) — Read-only access to live AWS resources
 - **terraform** (`hashicorp/terraform-mcp-server`) — Terraform operations via Docker, workspace mounted at `/workspace`
 
 AWS credentials and region are configured in `.claude/settings.local.json` (gitignored), not in `.mcp.json`. This keeps secrets out of version control and provides a single source of truth for all tools.

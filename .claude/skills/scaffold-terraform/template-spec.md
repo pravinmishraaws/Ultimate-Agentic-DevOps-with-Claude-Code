@@ -4,6 +4,7 @@ Generate these files in the `terraform/` directory:
 
 **terraform/main.tf:**
 - S3 bucket (private, no public access, block all public ACLs)
+  - `force_destroy = true`, so that `/tf-destroy` can remove the bucket with its files. Remove this line for real production data
 - S3 bucket policy granting CloudFront OAC read access
 - CloudFront Origin Access Control (OAC) — NOT legacy OAI
 - CloudFront distribution with:
